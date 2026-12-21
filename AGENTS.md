@@ -1,7 +1,5 @@
 # media-extract-skill
 
-Project facts for coding agents and contributors.
-
 Agent skill for media metadata, captions, local transcription, and still frames. `SKILL.md` is the skill entry point.
 
 ## Layout
@@ -11,17 +9,9 @@ Agent skill for media metadata, captions, local transcription, and still frames.
 
 ## Verify
 
-Matches CI (`.github/workflows/`):
+Matches CI (`.github/workflows/ci.yml`):
 
 - `pip install pytest`
 - `python -m compileall scripts tests`
 - `python scripts/documentation.py --check`
 - `python -m pytest tests/ -q`
-
-## Docs
-
-- Facts and known gaps: [`docs/KB.md`](docs/KB.md). Update it in the same change when a documented fact changes.
-
-## Issues and PRs
-
-Issue forms in `.github/ISSUE_TEMPLATE/` apply the `bug`, `feature`, and `chore` labels.
